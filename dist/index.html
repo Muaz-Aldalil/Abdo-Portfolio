@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- ===== PRIMARY META ===== -->
+    <meta name="description" content="Abdo — Full-Stack Developer Portfolio. Building modern web experiences." />
+    <meta name="theme-color" content="#1e1b4b" />
+    <meta name="author" content="Abdo" />
+    <link rel="canonical" href="https://abdo.dev" />
+
+    <!-- ===== OPEN GRAPH (Facebook, LinkedIn, Discord) ===== -->
+    <meta property="og:title" content="Abdo — Full-Stack Developer Portfolio" />
+    <meta property="og:description" content="Full-stack developer building performant, accessible web applications with React, Node.js, and modern technologies." />
+    <meta property="og:image" content="https://abdo.dev/og-image.png" />
+    <meta property="og:url" content="https://abdo.dev" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- ===== TWITTER CARD ===== -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Abdo — Full-Stack Developer Portfolio" />
+    <meta name="twitter:description" content="Full-stack developer building performant, accessible web applications." />
+    <meta name="twitter:image" content="https://abdo.dev/og-image.png" />
+
+    <!-- ===== STRUCTURED DATA (JSON-LD) ===== -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Abdo",
+      "jobTitle": "Full-Stack Developer",
+      "url": "https://abdo.dev",
+      "sameAs": [
+        "https://github.com/abdo",
+        "https://linkedin.com/in/abdo",
+        "https://twitter.com/abdo"
+      ],
+      "knowsAbout": [
+        "React", "Node.js", "PostgreSQL", "TypeScript",
+        "Tailwind CSS", "Docker", "REST API Design", "Git"
+      ]
+    }
+    </script>
+
+    <!-- ===== SITEMAP ===== -->
+    <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
+
+    <!-- ===== ANALYTICS (Google Analytics 4) ===== -->
+    <!--
+      To enable analytics:
+        1. Set VITE_GA_MEASUREMENT_ID in your .env file:
+             VITE_GA_MEASUREMENT_ID=G-XXXXXXXXXX
+        2. The snippet below will auto-activate at build time.
+      Replace with Plausible, Umami, or Fathom if preferred.
+    -->
+    <script>
+      window.addEventListener('load', function () {
+        var gaId = import.meta && import.meta.env && import.meta.env.VITE_GA_MEASUREMENT_ID;
+        if (!gaId) return;
+        var s = document.createElement('script');
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=' + gaId;
+        s.async = true;
+        document.head.appendChild(s);
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function(){ dataLayer.push(arguments); };
+        window.gtag('js', new Date());
+        window.gtag('config', gaId);
+      });
+    </script>
+
+    <!-- Google Fonts: Inter (body + headings) + JetBrains Mono (code) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Abdo — Full-Stack Developer</title>
+    <script type="module" crossorigin src="/assets/index-DU7vxJYL.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-ykSYg5i5.css">
+  </head>
+  <body class="bg-slate-950 text-slate-100 font-body antialiased">
+    <noscript>
+      <div style="padding: 2rem; text-align: center; color: #94a3b8;">
+        <h1 style="font-size: 1.5rem; margin-bottom: 0.5rem;">Abdo — Full-Stack Developer</h1>
+        <p>This portfolio requires JavaScript to be enabled. Please enable JavaScript and reload.</p>
+      </div>
+    </noscript>
+    <div id="root"></div>
+  </body>
+</html>
